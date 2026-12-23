@@ -1,0 +1,19 @@
+{
+  "name": "binbin",
+  "displayName": "binbin",
+  "version": "1.0.0",
+  "description": "A little help for your home. Plan the week, find what you stored, build a shared grocery list and see what’s left in your household budget.",
+  "author": {
+    "name": "Getz LLC",
+    "url": "https://binbinlove.com",
+    "email": "help@binbinlove.com"
+  },
+  "homepage": "https://binbinlove.com/claude",
+  "repository": "https://github.com/BigHitterG/binbin-claude",
+  "icon": "./assets/binbin.png",
+  "documentationUrl": "https://binbinlove.com/help/claude",
+  "supportUrl": "https://binbinlove.com/support",
+  "privacyPolicyUrl": "https://binbinlove.com/privacy",
+  "termsOfServiceUrl": "https://binbinlove.com/terms",
+  "keywords": ["household", "family", "calendar", "storage", "groceries", "budget"]
+}
