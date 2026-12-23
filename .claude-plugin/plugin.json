@@ -1,15 +1,14 @@
 {
   "name": "binbin",
   "displayName": "binbin",
-  "version": "1.0.0",
-  "description": "A little help for your home. Plan the week, find what you stored, build a shared grocery list and see what’s left in your household budget.",
+  "version": "1.0.1",
+  "description": "A little help for your home. Plan the week, find stored items, share a grocery list and review your budget. With permission, Claude can edit or delete shared records and publish financial summaries to your household dashboard.",
   "author": {
     "name": "Getz LLC",
     "url": "https://binbinlove.com",
     "email": "help@binbinlove.com"
   },
   "homepage": "https://binbinlove.com/claude",
-  "repository": "https://github.com/BigHitterG/binbin-claude",
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://binbinlove.com/help/claude",
   "supportUrl": "https://binbinlove.com/support",
