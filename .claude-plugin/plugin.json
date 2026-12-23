@@ -10,7 +10,7 @@
   },
   "homepage": "https://binbinlove.com/claude",
   "repository": "https://github.com/BigHitterG/binbin-claude",
-  "icon": "./assets/binbin.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://binbinlove.com/help/claude",
   "supportUrl": "https://binbinlove.com/support",
   "privacyPolicyUrl": "https://binbinlove.com/privacy",

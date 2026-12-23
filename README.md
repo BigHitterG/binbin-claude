@@ -1,4 +1,4 @@
-![binbin](assets/binbin.png)
+![binbin](.claude-plugin/icon.png)
 
 # binbin
 
