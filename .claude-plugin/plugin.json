@@ -1,7 +1,7 @@
 {
   "name": "binbin",
   "displayName": "binbin",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "A little help for your home. Plan the week, find stored items, share a grocery list and review your budget. With permission, Claude can edit or delete shared records and publish financial summaries to your household dashboard.",
   "author": {
     "name": "Getz LLC",
