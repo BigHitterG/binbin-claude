@@ -17,11 +17,11 @@ Find the missing headlamp, get everyone ready for a busy Wednesday or work out w
 
 ## Connect your household
 
-1. Add the plugin in Claude. Open its **binbin** connector by **Getz LLC** and choose **Connect** if prompted.
-2. Sign in to binbin, select one household and choose your permissions. Each person connects their own account. You can start with read access.
+1. In Claude, open **Plugins → Discover**, select **binbin** by **Getz LLC**, and choose **Add**. Open the binbin connector and choose **Connect** if prompted.
+2. Sign in to your binbin account, select one household and review the permissions. If you are new to binbin, create a Free household at [binbinlove.com](https://binbinlove.com/) first, subject to pilot availability. No payment card or automatic charge is required for Free. You can start with read access.
 3. Ask “What’s on our binbin shopping list?” To make a change, try “Add a carton of oat milk if we still need it.”
 
-You need a binbin account. Saving changes requires household editing access and write permission. New households can start a trial. See [current plans and billing](https://binbinlove.com/terms). Budget reviews require separate financial read access.
+On Free, one designated household owner can connect AI; invited family members can join and edit shared records in binbin. Optional Plus costs $24.99 USD per household per year, plus applicable tax, and lets each household member connect their own AI. Saving changes requires household editing access and write permission. Budget reviews require available finance features and separate financial read permission. See [current plans and billing](https://binbinlove.com/terms). Claude is a separate service and its own usage limits apply.
 
 ## What Claude can do with your permission
 
@@ -43,6 +43,6 @@ The plugin runs no local programs and has no separate storage or analytics. It s
 
 ## Need a hand?
 
-If binbin is missing, open [binbin by Getz LLC](https://claude.ai/directory/binbin?from_search=binbin) and check whether your workspace allows connectors. For a different household, disconnect in binbin and reconnect to the one you want. If an edit fails, check write access before retrying. For setup, see [Using binbin with Claude](https://binbinlove.com/help/claude).
+If the plugin is unavailable, open [the existing binbin Community connector](https://claude.ai/directory/binbin?from_search=binbin) as an alternative and check whether your workspace allows connectors. For a different household, disconnect in binbin and reconnect to the one you want. If a connection or edit fails, check your household plan, role and write permission before retrying. For setup, see [Using binbin with Claude](https://binbinlove.com/help/claude).
 
 For help or security reports, contact [help@binbinlove.com](mailto:help@binbinlove.com). Include the step that failed and leave out sign-in codes, credentials and private household details.
